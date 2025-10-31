@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success College - מסלול לימודי בינה מלאכותית (AI)</title>
+    <!-- טעינת Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* הגדרת פונט Heebo, מתאים לקריאה בעברית */
+        @import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap');
+        body {
+            font-family: 'Heebo', sans-serif;
+        }
+        /* אנימציה פשוטה לכפתור ה-CTA */
+        @keyframes pulse-once {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(134, 46, 255, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(134, 46, 255, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(134, 46, 255, 0); }
+        }
+        .cta-button {
+            animation: pulse-once 1.5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div id="app" class="min-h-screen flex flex-col items-center p-4 sm:p-8">
+
+        <!-- כותרת ראשית (Hero Section) -->
+        <header class="w-full max-w-4xl text-center pt-8 pb-10 sm:pb-16">
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-indigo-700 leading-tight mb-2">
+                Success College
+            </h1>
+            <p class="text-2xl sm:text-4xl font-bold text-gray-900 mb-6">
+                זה הזמן שלך להיכנס לתחום ה-<span class="text-fuchsia-600">AI</span> הבוער
+            </p>
+            <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto">
+                מסלול לימודי בינה מלאכותית (AI) ממוקד קריירה עם ליווי אישי עד להשתלבות בתעשייה.
+            </p>
+        </header>
+
+        <main class="w-full max-w-4xl grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+
+            <!-- עמודת היתרונות (למה לבחור בנו) -->
+            <div class="lg:col-span-2 bg-white p-6 sm:p-8 rounded-xl shadow-2xl border-t-4 border-fuchsia-500">
+                
+                <!-- מה תלמד/י? -->
+                <section class="mb-10">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                        <span class="ml-3 text-fuchsia-500">🧠</span> מה תלמד/י?
+                    </h2>
+                    <ul class="space-y-4 text-lg text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-xl text-indigo-600 mt-0.5 ml-2">✅</span>
+                            <span>יסודות ה-AI והבנה עמוקה של איך זה עובד.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-xl text-indigo-600 mt-0.5 ml-2">✅</span>
+                            <span>למידת מכונה (Machine Learning) ורשתות נוירונים.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-xl text-indigo-600 mt-0.5 ml-2">✅</span>
+                            <span>שימוש מעשי בכלי AI מתקדמים (כמו ChatGPT, Midjourney ועוד).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-xl text-indigo-600 mt-0.5 ml-2">✅</span>
+                            <span>פרויקטים מעשיים לבניית תיק עבודות מרשים.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-xl text-indigo-600 mt-0.5 ml-2">✅</span>
+                            <span>הכנה לעולם העבודה: ראיונות, תיק עבודות והשמה.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- למה Success College? -->
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                        <span class="ml-3 text-fuchsia-500">🚀</span> למה Success College?
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700">
+                        <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                            <h3 class="font-semibold text-xl text-indigo-700 mb-1">מסלול ממוקד קריירה</h3>
+                            <p class="text-base">לא תיאוריה מיותרת – רק ידע שרלוונטי לשוק העבודה.</p>
+                        </div>
+                        <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                            <h3 class="font-semibold text-xl text-indigo-700 mb-1">מרצים מהתעשייה</h3>
+                            <p class="text-base">לומדים מהטובים ביותר, שמלמדים מהשטח ומחוברים למה שקורה עכשיו.</p>
+                        </div>
+                        <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                            <h3 class="font-semibold text-xl text-indigo-700 mb-1">ליווי אישי עד לעבודה</h3>
+                            <p class="text-base">תמיכה צמודה עד למציאת המשרה הראשונה שלך בתחום.</p>
+                        </div>
+                        <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                            <h3 class="font-semibold text-xl text-indigo-700 mb-1">מתאים לכולם</h3>
+                            <p class="text-base">גם ללא רקע טכנולוגי קודם. המסלול נוח עם אופציה ללמידה מרחוק.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- עמודת טופס ההרשמה -->
+            <div class="lg:col-span-1 bg-indigo-700 p-6 sm:p-8 rounded-xl shadow-2xl h-fit sticky top-4">
+                <h2 class="text-3xl font-extrabold text-white text-center mb-2">
+                    הצטרפו להצלחה!
+                </h2>
+                <p class="text-fuchsia-300 text-center mb-6 text-lg font-medium">
+                    <span class="font-black text-yellow-300">הביקוש עצום, השכר בהתאם.</span> עכשיו הזמן שלך להיכנס פנימה.
+                </p>
+
+                <!-- טופס יצירת קשר עם mailto: -->
+                <form id="contactForm" 
+                      method="get" 
+                      action="mailto:Alameer.coll@gmail.com"
+                      enctype="text/plain"
+                      class="space-y-4">
+                    <div>
+                        <label for="fullName" class="block text-sm font-medium text-white mb-1">שם מלא:</label>
+                        <input type="text" id="fullName" name="שם מלא" required
+                               class="w-full p-3 rounded-lg border-2 border-transparent focus:border-fuchsia-400 focus:ring focus:ring-fuchsia-400 bg-white text-gray-800 transition duration-200"
+                               placeholder="השם שלך" aria-label="שם מלא">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-white mb-1">טלפון:</label>
+                        <input type="tel" id="phone" name="טלפון" required
+                               class="w-full p-3 rounded-lg border-2 border-transparent focus:border-fuchsia-400 focus:ring focus:ring-fuchsia-400 bg-white text-gray-800 transition duration-200"
+                               placeholder="05X-XXXXXXX" aria-label="טלפון">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-white mb-1">דוא"ל:</label>
+                        <input type="email" id="email" name="דואל" required
+                               class="w-full p-3 rounded-lg border-2 border-transparent focus:border-fuchsia-400 focus:ring focus:ring-fuchsia-400 bg-white text-gray-800 transition duration-200"
+                               placeholder="name@example.co.il" aria-label="דואל">
+                    </div>
+                    
+                    <button type="submit"
+                            class="cta-button w-full py-4 text-xl font-bold bg-fuchsia-500 text-white rounded-lg hover:bg-fuchsia-600 transition duration-300 shadow-xl mt-6">
+                        השאר/י פרטים והתחל/י בקריירה >>
+                    </button>
+                </form>
+            </div>
+
+        </main>
+
+        <!-- פרטי יצירת קשר נוספים (נוסף לפי בקשתך) -->
+        <section class="w-full max-w-4xl text-center py-6 px-4 bg-white rounded-xl shadow-2xl border-t-4 border-indigo-400 mt-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">ליצירת קשר עם מנהל המסלול</h2>
+            <div class="text-lg text-gray-700 space-y-2">
+                <p><strong>מנהל:</strong> סמיר סייד אחמד</p>
+                <p><strong>טלפון:</strong> 
+                    <a href="tel:0524333394" class="text-fuchsia-600 hover:text-fuchsia-800 font-bold transition duration-200 underline">
+                        052-4333394
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <!-- פוטר -->
+        <footer class="w-full max-w-4xl text-center py-8 border-t border-gray-200 mt-12">
+            <p class="text-sm text-gray-500">© 2025 Success College. כל הזכויות שמורות. AI: המקצוע של העתיד.</p>
+        </footer>
+    </div>
+
+    <!-- לוגיקת JavaScript לטיפול בטופס הוסרה כדי לאפשר ל-mailto: לפעול. -->
+    <script>
+        // לוגיקת שליחת הטופס הוסרה. כעת, לחיצה על "שלח" תפתח את תוכנת המייל של המשתמש.
+    </script>
+</body>
+</html>
+
